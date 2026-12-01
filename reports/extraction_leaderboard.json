@@ -1,0 +1,184 @@
+[
+  {
+    "model": "rules",
+    "emails": 24,
+    "exact_match": 0.8333,
+    "field_accuracy": 0.9697,
+    "per_field": {
+      "supplier": 1.0,
+      "update_type": 0.917,
+      "po_number": 1.0,
+      "sku": 1.0,
+      "quantity": 1.0,
+      "delay_days": 0.875,
+      "new_date": 0.958,
+      "capacity_pct_change": 1.0,
+      "price_pct_change": 1.0,
+      "effective_weeks": 1.0,
+      "needs_human_review": 0.917
+    },
+    "type_accuracy": 0.9167,
+    "seconds": 0.0,
+    "cost_usd": 0,
+    "llm_latency_p95_s": 0.0,
+    "invalid_outputs": 0,
+    "fallbacks": 0,
+    "failures": [
+      {
+        "id": "g03",
+        "exact": false,
+        "errors": [
+          {
+            "field": "new_date",
+            "expected": null,
+            "got": "2027-01-01"
+          }
+        ]
+      },
+      {
+        "id": "g07",
+        "exact": false,
+        "errors": [
+          {
+            "field": "update_type",
+            "expected": "delay",
+            "got": "other"
+          },
+          {
+            "field": "delay_days",
+            "expected": 7,
+            "got": null
+          },
+          {
+            "field": "needs_human_review",
+            "expected": null,
+            "got": true
+          }
+        ]
+      },
+      {
+        "id": "g12",
+        "exact": false,
+        "errors": [
+          {
+            "field": "update_type",
+            "expected": "delay",
+            "got": "other"
+          },
+          {
+            "field": "delay_days",
+            "expected": 14,
+            "got": null
+          },
+          {
+            "field": "needs_human_review",
+            "expected": null,
+            "got": true
+          }
+        ]
+      },
+      {
+        "id": "g22",
+        "exact": false,
+        "errors": [
+          {
+            "field": "delay_days",
+            "expected": 10,
+            "got": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "model": "scripted",
+    "emails": 24,
+    "exact_match": 0.8333,
+    "field_accuracy": 0.9697,
+    "per_field": {
+      "supplier": 1.0,
+      "update_type": 0.917,
+      "po_number": 1.0,
+      "sku": 1.0,
+      "quantity": 1.0,
+      "delay_days": 0.875,
+      "new_date": 0.958,
+      "capacity_pct_change": 1.0,
+      "price_pct_change": 1.0,
+      "effective_weeks": 1.0,
+      "needs_human_review": 0.917
+    },
+    "type_accuracy": 0.9167,
+    "seconds": 0.01,
+    "cost_usd": 0.0,
+    "llm_latency_p95_s": 0.0003,
+    "invalid_outputs": 0,
+    "fallbacks": 0,
+    "failures": [
+      {
+        "id": "g03",
+        "exact": false,
+        "errors": [
+          {
+            "field": "new_date",
+            "expected": null,
+            "got": "2027-01-01"
+          }
+        ]
+      },
+      {
+        "id": "g07",
+        "exact": false,
+        "errors": [
+          {
+            "field": "update_type",
+            "expected": "delay",
+            "got": "other"
+          },
+          {
+            "field": "delay_days",
+            "expected": 7,
+            "got": null
+          },
+          {
+            "field": "needs_human_review",
+            "expected": null,
+            "got": true
+          }
+        ]
+      },
+      {
+        "id": "g12",
+        "exact": false,
+        "errors": [
+          {
+            "field": "update_type",
+            "expected": "delay",
+            "got": "other"
+          },
+          {
+            "field": "delay_days",
+            "expected": 14,
+            "got": null
+          },
+          {
+            "field": "needs_human_review",
+            "expected": null,
+            "got": true
+          }
+        ]
+      },
+      {
+        "id": "g22",
+        "exact": false,
+        "errors": [
+          {
+            "field": "delay_days",
+            "expected": 10,
+            "got": null
+          }
+        ]
+      }
+    ]
+  }
+]

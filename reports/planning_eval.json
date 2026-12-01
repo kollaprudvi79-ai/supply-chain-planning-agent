@@ -1,0 +1,325 @@
+{
+  "runs": 10,
+  "submitted": 10,
+  "aggregate": {
+    "agent_fill_rate": 0.908,
+    "agent_cost": 221908.0,
+    "min_max_fill_rate": 0.7501,
+    "min_max_cost": 285675.0,
+    "do_nothing_fill_rate": 0.5654,
+    "do_nothing_cost": 308087.0,
+    "cost_saving_vs_min_max": 0.2232
+  },
+  "per_seed": [
+    {
+      "seed": 1,
+      "submitted": true,
+      "run_id": "20261201-120209-0af99e",
+      "emails_applied": 4,
+      "emails_to_human": 1,
+      "agent_fill_rate": 0.9185,
+      "min_max_fill_rate": 0.6947,
+      "do_nothing_fill_rate": 0.6547,
+      "agent_cost": 187145.0,
+      "min_max_cost": 253961.0,
+      "do_nothing_cost": 247526.0,
+      "trace": {
+        "llm_calls": 15,
+        "llm_latency_p50_s": 0.0001,
+        "llm_latency_p95_s": 0.0006,
+        "by_model": {
+          "scripted": {
+            "calls": 15,
+            "input_tokens": 0,
+            "output_tokens": 0,
+            "cost_usd": 0.0
+          }
+        },
+        "tool_calls": 9,
+        "tool_errors": 0,
+        "extract_invalid_outputs": 0,
+        "extract_fallbacks": 0,
+        "guardrail_blocks": 0
+      }
+    },
+    {
+      "seed": 2,
+      "submitted": true,
+      "run_id": "20261201-120209-235402",
+      "emails_applied": 4,
+      "emails_to_human": 1,
+      "agent_fill_rate": 0.9051,
+      "min_max_fill_rate": 0.8022,
+      "do_nothing_fill_rate": 0.5716,
+      "agent_cost": 215986.0,
+      "min_max_cost": 267466.0,
+      "do_nothing_cost": 298113.0,
+      "trace": {
+        "llm_calls": 15,
+        "llm_latency_p50_s": 0.0001,
+        "llm_latency_p95_s": 0.0001,
+        "by_model": {
+          "scripted": {
+            "calls": 15,
+            "input_tokens": 0,
+            "output_tokens": 0,
+            "cost_usd": 0.0
+          }
+        },
+        "tool_calls": 9,
+        "tool_errors": 0,
+        "extract_invalid_outputs": 0,
+        "extract_fallbacks": 0,
+        "guardrail_blocks": 0
+      }
+    },
+    {
+      "seed": 3,
+      "submitted": true,
+      "run_id": "20261201-120210-a4211d",
+      "emails_applied": 4,
+      "emails_to_human": 1,
+      "agent_fill_rate": 0.9123,
+      "min_max_fill_rate": 0.7818,
+      "do_nothing_fill_rate": 0.5581,
+      "agent_cost": 210761.0,
+      "min_max_cost": 266899.0,
+      "do_nothing_cost": 299381.0,
+      "trace": {
+        "llm_calls": 15,
+        "llm_latency_p50_s": 0.0001,
+        "llm_latency_p95_s": 0.0001,
+        "by_model": {
+          "scripted": {
+            "calls": 15,
+            "input_tokens": 0,
+            "output_tokens": 0,
+            "cost_usd": 0.0
+          }
+        },
+        "tool_calls": 9,
+        "tool_errors": 0,
+        "extract_invalid_outputs": 0,
+        "extract_fallbacks": 0,
+        "guardrail_blocks": 0
+      }
+    },
+    {
+      "seed": 4,
+      "submitted": true,
+      "run_id": "20261201-120210-9ac27f",
+      "emails_applied": 4,
+      "emails_to_human": 1,
+      "agent_fill_rate": 0.9124,
+      "min_max_fill_rate": 0.7167,
+      "do_nothing_fill_rate": 0.5291,
+      "agent_cost": 254153.0,
+      "min_max_cost": 346115.0,
+      "do_nothing_cost": 370627.0,
+      "trace": {
+        "llm_calls": 15,
+        "llm_latency_p50_s": 0.0001,
+        "llm_latency_p95_s": 0.0002,
+        "by_model": {
+          "scripted": {
+            "calls": 15,
+            "input_tokens": 0,
+            "output_tokens": 0,
+            "cost_usd": 0.0
+          }
+        },
+        "tool_calls": 9,
+        "tool_errors": 0,
+        "extract_invalid_outputs": 0,
+        "extract_fallbacks": 0,
+        "guardrail_blocks": 0
+      }
+    },
+    {
+      "seed": 5,
+      "submitted": true,
+      "run_id": "20261201-120210-685ffc",
+      "emails_applied": 4,
+      "emails_to_human": 1,
+      "agent_fill_rate": 0.9085,
+      "min_max_fill_rate": 0.726,
+      "do_nothing_fill_rate": 0.5629,
+      "agent_cost": 227287.0,
+      "min_max_cost": 303614.0,
+      "do_nothing_cost": 314338.0,
+      "trace": {
+        "llm_calls": 15,
+        "llm_latency_p50_s": 0.0001,
+        "llm_latency_p95_s": 0.0001,
+        "by_model": {
+          "scripted": {
+            "calls": 15,
+            "input_tokens": 0,
+            "output_tokens": 0,
+            "cost_usd": 0.0
+          }
+        },
+        "tool_calls": 9,
+        "tool_errors": 0,
+        "extract_invalid_outputs": 0,
+        "extract_fallbacks": 0,
+        "guardrail_blocks": 0
+      }
+    },
+    {
+      "seed": 6,
+      "submitted": true,
+      "run_id": "20261201-120210-84465d",
+      "emails_applied": 4,
+      "emails_to_human": 1,
+      "agent_fill_rate": 0.9063,
+      "min_max_fill_rate": 0.8158,
+      "do_nothing_fill_rate": 0.5857,
+      "agent_cost": 240476.0,
+      "min_max_cost": 279393.0,
+      "do_nothing_cost": 317960.0,
+      "trace": {
+        "llm_calls": 15,
+        "llm_latency_p50_s": 0.0001,
+        "llm_latency_p95_s": 0.0001,
+        "by_model": {
+          "scripted": {
+            "calls": 15,
+            "input_tokens": 0,
+            "output_tokens": 0,
+            "cost_usd": 0.0
+          }
+        },
+        "tool_calls": 9,
+        "tool_errors": 0,
+        "extract_invalid_outputs": 0,
+        "extract_fallbacks": 0,
+        "guardrail_blocks": 0
+      }
+    },
+    {
+      "seed": 7,
+      "submitted": true,
+      "run_id": "20261201-120211-a9dfd5",
+      "emails_applied": 4,
+      "emails_to_human": 1,
+      "agent_fill_rate": 0.9178,
+      "min_max_fill_rate": 0.7845,
+      "do_nothing_fill_rate": 0.5583,
+      "agent_cost": 215366.0,
+      "min_max_cost": 267823.0,
+      "do_nothing_cost": 300641.0,
+      "trace": {
+        "llm_calls": 15,
+        "llm_latency_p50_s": 0.0002,
+        "llm_latency_p95_s": 0.0002,
+        "by_model": {
+          "scripted": {
+            "calls": 15,
+            "input_tokens": 0,
+            "output_tokens": 0,
+            "cost_usd": 0.0
+          }
+        },
+        "tool_calls": 9,
+        "tool_errors": 0,
+        "extract_invalid_outputs": 0,
+        "extract_fallbacks": 0,
+        "guardrail_blocks": 0
+      }
+    },
+    {
+      "seed": 8,
+      "submitted": true,
+      "run_id": "20261201-120211-ed7f84",
+      "emails_applied": 4,
+      "emails_to_human": 1,
+      "agent_fill_rate": 0.8803,
+      "min_max_fill_rate": 0.7391,
+      "do_nothing_fill_rate": 0.508,
+      "agent_cost": 244325.0,
+      "min_max_cost": 308278.0,
+      "do_nothing_cost": 332615.0,
+      "trace": {
+        "llm_calls": 15,
+        "llm_latency_p50_s": 0.0001,
+        "llm_latency_p95_s": 0.0002,
+        "by_model": {
+          "scripted": {
+            "calls": 15,
+            "input_tokens": 0,
+            "output_tokens": 0,
+            "cost_usd": 0.0
+          }
+        },
+        "tool_calls": 9,
+        "tool_errors": 0,
+        "extract_invalid_outputs": 0,
+        "extract_fallbacks": 0,
+        "guardrail_blocks": 0
+      }
+    },
+    {
+      "seed": 9,
+      "submitted": true,
+      "run_id": "20261201-120211-490f0d",
+      "emails_applied": 4,
+      "emails_to_human": 1,
+      "agent_fill_rate": 0.9046,
+      "min_max_fill_rate": 0.7,
+      "do_nothing_fill_rate": 0.5657,
+      "agent_cost": 236650.0,
+      "min_max_cost": 310747.0,
+      "do_nothing_cost": 319422.0,
+      "trace": {
+        "llm_calls": 15,
+        "llm_latency_p50_s": 0.0001,
+        "llm_latency_p95_s": 0.0001,
+        "by_model": {
+          "scripted": {
+            "calls": 15,
+            "input_tokens": 0,
+            "output_tokens": 0,
+            "cost_usd": 0.0
+          }
+        },
+        "tool_calls": 9,
+        "tool_errors": 0,
+        "extract_invalid_outputs": 0,
+        "extract_fallbacks": 0,
+        "guardrail_blocks": 0
+      }
+    },
+    {
+      "seed": 10,
+      "submitted": true,
+      "run_id": "20261201-120212-8f3419",
+      "emails_applied": 4,
+      "emails_to_human": 1,
+      "agent_fill_rate": 0.9144,
+      "min_max_fill_rate": 0.7404,
+      "do_nothing_fill_rate": 0.5596,
+      "agent_cost": 186927.0,
+      "min_max_cost": 252458.0,
+      "do_nothing_cost": 280244.0,
+      "trace": {
+        "llm_calls": 15,
+        "llm_latency_p50_s": 0.0001,
+        "llm_latency_p95_s": 0.0001,
+        "by_model": {
+          "scripted": {
+            "calls": 15,
+            "input_tokens": 0,
+            "output_tokens": 0,
+            "cost_usd": 0.0
+          }
+        },
+        "tool_calls": 9,
+        "tool_errors": 0,
+        "extract_invalid_outputs": 0,
+        "extract_fallbacks": 0,
+        "guardrail_blocks": 0
+      }
+    }
+  ]
+}

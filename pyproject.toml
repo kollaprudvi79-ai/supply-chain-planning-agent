@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "supplyops-agent"
+version = "0.1.0"
+description = "An LLM agent that plans production, replenishment and transfers for a consumer-goods supply chain, with tool calling, an optimizer, evals and tracing."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+dependencies = ["pydantic>=2.5", "numpy>=1.26", "scipy>=1.11"]
+
+[project.optional-dependencies]
+openai = ["openai>=1.40"]
+anthropic = ["anthropic>=0.34"]
+hf = ["transformers>=4.44", "torch>=2.2"]
+dev = ["pytest>=8"]
+
+[project.scripts]
+supplyops = "supplyops.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["supplyops*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
